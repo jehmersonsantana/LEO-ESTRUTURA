@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"89d33bda9c6ed26a","type":"link","url":"https://linktr.ee/ReduzEnergia?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnSJWuCnvy0TaMbwzxZDqTyDRmraVB0KG2_tdFY52uAZLHd1uMqKaRAY4PN5Y_aem_mvdGPMw1c2QMPvGi0b-xWg","x":-1040,"y":-1022,"width":400,"height":560},
+		{"id":"3eeee499bd23021c","type":"file","file":"Pasted image 20260722165329.png","x":-940,"y":-240,"width":300,"height":125},
+		{"id":"8dd5bbd2f162abe8","type":"file","file":"Pasted image 20260722165458.png","x":180,"y":-151,"width":399,"height":142},
+		{"id":"12ee0b4b154a4e13","type":"link","url":"https://linktr.ee/carignanoadvogados?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnBorbNDAGNG9ruquEphdSIW25GjuQMhQjtR0r1-PokNpxMY1qNcfBl-u7Fvs_aem_009bPvTJ-apkWHw7RBD-8g","x":180,"y":-1120,"width":400,"height":658},
+		{"id":"da507fdb99a80108","type":"file","file":"Pasted image 20260722165640.png","x":1180,"y":-173,"width":399,"height":134},
+		{"id":"b8378e76ba0b2ec7","type":"link","url":"https://consultpatrimonial.com.br/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnPwIhlTdyK5dcNw6h9mu-r076PZEan8hzwY37VmoaVwc974uD-2ipiFsHFYk_aem_RcXErjAtYoeOBGrl6dE9Yg","x":1980,"y":-1022,"width":400,"height":400},
+		{"id":"3357cd73731c62aa","type":"file","file":"Pasted image 20260722165858.png","x":1980,"y":-158,"width":399,"height":156}
+	],
+	"edges":[
+		{"id":"f450c392b708dfc3","fromNode":"3eeee499bd23021c","fromSide":"top","toNode":"89d33bda9c6ed26a","toSide":"bottom"},
+		{"id":"0204af828b4d254a","fromNode":"8dd5bbd2f162abe8","fromSide":"top","toNode":"12ee0b4b154a4e13","toSide":"bottom"},
+		{"id":"94588581e6085df6","fromNode":"3357cd73731c62aa","fromSide":"top","toNode":"b8378e76ba0b2ec7","toSide":"bottom"}
+	]
+}

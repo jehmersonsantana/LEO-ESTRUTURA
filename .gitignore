@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.env
+.env.*
+
+# Obsidian — estado pessoal (manter plugins/config compartilhado)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
+# Áudio / vídeo pesados
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+*.mp3
+*.flac
